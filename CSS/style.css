@@ -10,8 +10,6 @@
     display: flex;
     align-items: center;
     justify-content:space-around;
-    /* height: 60px; */
-    background-color: yellow;
 }
 
 .logo{
@@ -20,7 +18,6 @@
 
 .contact-btn{
     background-color: white;
-    /* color: black; */
     padding: 10px 50px;
     border-radius: 30px;
     transition: 0.3 ease;
@@ -35,7 +32,6 @@
 
 /* // Hero Section 1 Style here  */
 .hero-section1 {
-    background-color: coral;
   width: 100%;
   min-height: 85vh;
 
@@ -46,7 +42,7 @@
   text-align: center;
   padding: 40px 20px;
   /* background-color: coral; */
-  background-image: url("../Assets/background-complete\ 1.png");
+  background-image: url(../Assets/background-complete\ 1.png);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -111,8 +107,8 @@ border : 2px solid #0078FF
     
 }
 
+ 
 .hero-section2{
-    background-color: darkseagreen;
     width: 100%;
   min-height: 95vh;
     display: flex;
@@ -172,7 +168,6 @@ transition: 0.3 ease;
 
 /* Services Section  Style here  */
 .services-Section{
-    background-color: goldenrod;
     width: 100%;
     min-height: 100vh;
     display: flex;
@@ -206,9 +201,11 @@ gap: 40px;
   justify-content: center;
   gap: 10px;
   padding: 30px 30px;
-  border-radius: 5px;
+  border-radius: 10px;
   text-align: center;
   transition: transform 0.3s ease;
+  border: 0.1px solid rgb(226, 216, 216);
+  box-shadow: 0px 4px 10px rgba(155, 151, 151, 0.15);
   
 }
 .card:hover{
@@ -226,6 +223,88 @@ gap: 40px;
 
 .card p{
     color:rgb(124, 122, 122)
+}
+
+/* Digital Landscape Advantage Section Landscape Style here  */
+.advantage-Section{
+    background-color: rgb(162, 224, 82);
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 60px 80px;
+}
+.advantage-text-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.advantage-Heading{
+    font-size: 30px;
+}
+.advantage-para{
+font-size: 20px;
+}
+
+.digital-landscape-Content{
+  width: 80%;
+  display: flex;
+align-items: center;
+justify-content:space-between;
+
+}
+
+.digital-landscape-left-part{
+display: grid;
+grid-template-rows: repeat(
+  4,1fr
+);
+gap: 20px;
+z-index: 100;
+}
+.left-part-adv{
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 20px;
+  border-radius: 10px;
+  border: solid 0.5px rgb(173, 164, 164);
+   box-shadow: 0px 4px 10px rgba(155, 151, 151, 0.15);
+}
+.left-part-adv:hover{
+  background-color: #f3f0f0;
+}
+
+.left-part-adv-text{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.digital-landscape-right-part{
+
+}
+.landscape-img{
+width: 620px;
+}
+/* Property Inquires Section Style here  */
+.property-inquiry-section{
+  background-color: rgb(232, 150, 150);
+width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 60px 80px;
 }
 
 
