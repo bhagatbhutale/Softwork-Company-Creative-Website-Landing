@@ -3,6 +3,9 @@
   padding: 0;
   box-sizing: border-box;
 }
+body{
+  font-family: "Montserrat", sans-serif;
+}
 
 
 /* Navbar Style here  */
@@ -227,7 +230,6 @@ gap: 40px;
 
 /* Digital Landscape Advantage Section Landscape Style here  */
 .advantage-Section{
-    background-color: rgb(162, 224, 82);
     width: 100%;
     min-height: 100vh;
     display: flex;
@@ -275,7 +277,7 @@ z-index: 100;
   gap: 25px;
   padding: 20px 20px;
   border-radius: 10px;
-  border: solid 0.5px rgb(173, 164, 164);
+  border: 0.1px solid rgb(226, 216, 216);
    box-shadow: 0px 4px 10px rgba(155, 151, 151, 0.15);
 }
 .left-part-adv:hover{
@@ -296,7 +298,6 @@ width: 620px;
 }
 /* Property Inquires Section Style here  */
 .property-inquiry-section{
-  background-color: rgb(232, 150, 150);
 width: 100%;
     min-height: 100vh;
     display: flex;
@@ -306,6 +307,79 @@ width: 100%;
     gap: 100px;
     padding: 60px 80px;
 }
+
+
+/* // Inquiry Section 2 Style Here  */
+.inquiry-sec2{
+  /* background-color: gold; */
+  width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 85px;
+    padding: 40px 40px;
+    margin: 0 auto;
+}
+
+.grid-cards{
+  width: 80%;
+  display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ gap: 40px 0px;
+}
+
+.inquiry-sec2-card{
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  margin: 0 auto;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px 30px;
+  border-radius: 10px;
+  text-align: center;
+} 
+.inquiry-sec2-card img{
+  width: 150px;
+}
+.inquiry-sec2-card{
+  line-height: 25px;
+}
+
+/* Action Section Style Here  */
+/* Action Section Style Similar as a Upper part ok */
+
+
+.pease-of-mind-part{
+  width: 100%;
+    min-height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 40px;
+    margin: 0 auto;
+    background: 
+    radial-gradient(circle at 12% 85%, rgba(191, 219, 254, 0.55) 0%, transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(254, 215, 205, 0.55) 0%, transparent 45%),
+    #ffffff;
+}
+
+.pease-content{
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+  line-height: 25px;
+
+
+}
+
 
 
 @media (max-width: 480px) {
@@ -348,7 +422,7 @@ font-size: 20px;
 
   .hero-sec1-img{
     position: relative;
-    top:-90px
+    top:-55px
   }
 
   .hero-img{
@@ -403,17 +477,46 @@ font-size: 15px;
 .services-text-content{
    text-align: center;
 }
-/* .services-para{
-    display: flex;
-align-items: center;
-justify-content: center;
-} */
 
 .card-Section{
 display: grid;
 grid-template-columns: repeat(1, 1fr);
 }
 
+/* Digital landscape here  */
+
+.advantage-Section{
+  padding: 0px 20px;
+  align-items: center;
+}
+.digital-landscape-Content{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 20px;
+
+}
+
+.left-part-adv{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  
+}
+
+.landscape-img{
+width: 320px;
+}
+
+/* Inquiry Section 1, 2 (Driving property Inquiry to Conversion)  */
+.grid-cards{
+  width: 100%;
+ grid-template-columns: repeat(1, 1fr);
+ gap: 30px 0px;
+}
 }
 
 
