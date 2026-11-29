@@ -667,6 +667,20 @@ body {
   justify-content: center;
   margin-top: 12px;
 }
+
+.h-s-r-p-contact-btn {
+  flex: 1 / -1;
+  border-radius: 30px;
+  background-color: #0078ff;
+  color: white;
+  padding: 10px 60px;
+  border-radius: 30px;
+  transition: 0.3 ease;
+  font-size: 20px;
+  cursor: pointer;
+  border: 2px solid #0078ff;
+  transition: 0.3 ease;
+}
 /* button Reuse from hero sec1 btn Style */
 
 /* Footer Section Style here  */
@@ -941,6 +955,7 @@ body {
   .contact-form {
     grid-template-columns: 1fr;
   }
+
 
   /* // Footer style here  */
   .footer-content {
