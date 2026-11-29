@@ -44,11 +44,12 @@ body {
 
   text-align: center;
   padding: 40px 20px;
-  /* background-color: coral; */
+  /* background-color: coral; only for testing */
   background-image: url(../Assets/background-complete\ 1.png);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+
 }
 
 .hero-section-content {
@@ -886,11 +887,23 @@ body {
   }
 
   /* Digital landscape here  */
+.advantage-text-content {
+  text-align: center;
+}
+.advantage-Heading {
+  font-size: 25px;
+}
+.advantage-para {
+  font-size: 15px;
+}
 
   .advantage-Section {
     padding: 0px 20px;
     align-items: center;
   }
+
+
+
   .digital-landscape-Content {
     width: 90%;
     display: flex;
